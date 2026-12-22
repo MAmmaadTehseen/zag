@@ -1,5 +1,28 @@
 # @zag-js/cascade-select
 
+## 1.49.6
+
+### Patch Changes
+
+- [`81b1f71`](https://github.com/chakra-ui/zag/commit/81b1f710e30a1cf8a5904d226f66243b181e5f58) Thanks
+  [@segunadebayo](https://github.com/segunadebayo)! - - Cancel a pending focus when the machine stops.
+
+- [`81b1f71`](https://github.com/chakra-ui/zag/commit/81b1f710e30a1cf8a5904d226f66243b181e5f58) Thanks
+  [@segunadebayo](https://github.com/segunadebayo)! - - Fix a late focus frame taking focus back from the field the user
+  moved to.
+- Updated dependencies [[`9738b6f`](https://github.com/chakra-ui/zag/commit/9738b6fd3f69e3c162c9b759d7056f5be0f94a39),
+  [`3a528d9`](https://github.com/chakra-ui/zag/commit/3a528d9e39ce08c47a2a12faa3c077f933174eb1)]:
+  - @zag-js/dismissable@1.49.6
+  - @zag-js/anatomy@1.49.6
+  - @zag-js/core@1.49.6
+  - @zag-js/types@1.49.6
+  - @zag-js/collection@1.49.6
+  - @zag-js/utils@1.49.6
+  - @zag-js/dom-query@1.49.6
+  - @zag-js/focus-visible@1.49.6
+  - @zag-js/popper@1.49.6
+  - @zag-js/rect-utils@1.49.6
+
 ## 1.49.5
 
 ### Patch Changes

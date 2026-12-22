@@ -1,5 +1,22 @@
 # @zag-js/toast
 
+## 1.49.6
+
+### Patch Changes
+
+- [#3852](https://github.com/chakra-ui/zag/pull/3852)
+  [`698e95a`](https://github.com/chakra-ui/zag/commit/698e95a5fae29c5c679f918bf443fb9d87312b59) Thanks
+  [@anss2006](https://github.com/anss2006)! - - Fix the middle of several overlapping toasts created together briefly
+  rendering too short.
+- Updated dependencies [[`9738b6f`](https://github.com/chakra-ui/zag/commit/9738b6fd3f69e3c162c9b759d7056f5be0f94a39),
+  [`3a528d9`](https://github.com/chakra-ui/zag/commit/3a528d9e39ce08c47a2a12faa3c077f933174eb1)]:
+  - @zag-js/dismissable@1.49.6
+  - @zag-js/anatomy@1.49.6
+  - @zag-js/core@1.49.6
+  - @zag-js/types@1.49.6
+  - @zag-js/utils@1.49.6
+  - @zag-js/dom-query@1.49.6
+
 ## 1.49.5
 
 ### Patch Changes
